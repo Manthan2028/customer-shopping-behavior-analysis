@@ -131,7 +131,7 @@ customer-shopping-behavior-analysis/
 ├── .gitignore
 │
 ├── notebooks/
-│   └── customer_shopping_behavior_analysis.ipynb
+│   └── customer_shopping_behavior_analysis_jupyter.ipynb
 │
 ├── sql/
 │   └── customer_behavior_analysis.sql
