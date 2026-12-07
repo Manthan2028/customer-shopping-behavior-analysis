@@ -127,22 +127,25 @@ These findings are descriptive and do not establish causal relationships.
 ```text
 customer-shopping-behavior-analysis/
 │
-├── README.md
-├── .gitignore
-│
 ├── notebooks/
 │   └── customer_shopping_behavior_analysis_jupyter.ipynb
-│
-├── sql/
-│   └── customer_behavior_analysis.sql
 │
 ├── powerbi/
 │   ├── customer_behavior_dashboard.pbix
 │   └── customer_behavior_dashboard_preview.png
 │
+├── ppt/
+│   └── Customer_Shopping_Behaviour_Analysis_ppt.pdf
+│
 ├── report/
 │   └── customer_shopping_behavior_analysis_report.pdf
 │
+├── sql/
+│   └── customer_behavior_analysis.sql
+│
+├── .gitignore
+├── LICENSE
+├── README.md
 └── requirements.txt
 ```
 
@@ -153,6 +156,26 @@ customer-shopping-behavior-analysis/
 - Purchase frequency was converted into approximate day intervals rather than actual observed purchase intervals.
 - The analysis is primarily descriptive and does not establish causal relationships.
 - Findings are limited to the available dataset.
+
+## Dataset
+
+The dataset used in this project was obtained from the original project repository by Amlan Mohanty.
+
+**Dataset:** customer_shopping_behavior.csv
+
+**Original Dataset Source:** [Customer Shopping Behavior Dataset](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI)
+
+The dataset contains 3,900 customer records and 18 original columns.
+
+The dataset is referenced from its original source and is not duplicated in this repository.
+
+## Acknowledgements
+
+This project was developed with reference to the tutorial by Amlan Mohanty.
+
+- **YouTube Tutorial:** [Complete Data Analytics Portfolio Project](https://youtu.be/5PrZvPeUw60)
+
+The tutorial served as a learning reference. This project includes independent adaptations.
 
 ## Author
 
