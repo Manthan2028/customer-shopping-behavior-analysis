@@ -145,6 +145,7 @@ customer-shopping-behavior-analysis/
 │
 ├── .gitignore
 ├── LICENSE
+├── LICENSE-DOCUMENTATION
 ├── README.md
 └── requirements.txt
 ```
@@ -176,6 +177,17 @@ This project was developed with reference to the tutorial by Amlan Mohanty.
 - **YouTube Tutorial:** [Complete Data Analytics Portfolio Project](https://youtu.be/5PrZvPeUw60)
 
 The tutorial served as a learning reference. This project includes independent adaptations.
+
+## License
+
+This repository uses different licences for different types of original work:
+
+- **Source Code:** Licensed under the [MIT License](LICENSE).
+- **Documentation and Creative Materials:** Licensed under [CC BY 4.0](LICENSE-DOCUMENTATION).
+
+You are free to use, modify and redistribute the covered materials, subject to the conditions of their respective licences.
+
+Third-party materials and datasets are excluded from these licences unless explicitly stated. Please refer to their original sources for applicable usage rights.
 
 ## Author
 
